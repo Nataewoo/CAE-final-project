@@ -5,7 +5,7 @@
 | 0.9 | [09SystemA.mph](mu_09/09SystemA.mph) | [09SystemB.mph](mu_09/09SystemB.mph) | [온도 이력](results/mu_09/Test2_FL_Thermal_Comparison.png) |
 | 0.2 | [02SystemA.mph](mu_02/02SystemA.mph) | [02SystemB.mph](mu_02/02SystemB.mph) | [온도 이력](results/mu_02/Test2_FL_Thermal_Comparison.png) |
 
-COMSOL Multiphysics 6.4에서 파일을 열고 **Results → 3D temperature** 또는 **Interface temperature**를 선택한다. **Tables → Test2 thermal history**에는 온도와 에너지 수지가 들어 있다. 각 노면 폴더의 `A_FL_import.csv`와 `B_FL_import.csv`는 제출 모델에 내장된 입력과 같다. [1D 약형 검산 모델](WeakForm_1D_Check.mph) · [전체 A/B 결과표](results/Case_Summary.csv) · [형상·경계조건·메시와 검산](results/Analysis_Process.md)
+COMSOL Multiphysics 6.4에서 파일을 열고 **Results → 3D temperature** 또는 **Interface temperature**를 선택한다. **Tables → Test2 thermal history**에는 온도와 에너지 수지가 들어 있다. 각 노면 폴더의 `A_FL_import.csv`와 `B_FL_import.csv`는 제출 모델에 내장된 입력과 같다. [1D 약형 검산 모델](WeakForm_1D_Check.mph) · [전체 A/B 결과표](results/Case_Summary.csv) · [COMSOL FEM Analysis](../docs/COMSOL_FEM_Analysis.md)
 
 ## 입력 재생성
 

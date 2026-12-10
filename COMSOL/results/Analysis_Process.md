@@ -1,5 +1,7 @@
 # COMSOL 해석 과정
 
+지배방정식, 1D 약형 유도와 수치 검산, 3D FEM 및 열수지는 [COMSOL FEM Analysis](../../docs/COMSOL_FEM_Analysis.md)에 정리했다.
+
 ## 1. Simulink 입력과 분석 범위
 
 원본은 MATLAB/Simulink [strong_brake_20261128_152000](../../MATLAB-Simulink/04-Study-60kmh/results/strong_brake_20261128_152000) 실행이다. 초기속도 60 km/h, 목표 감속도 4.0 m/s², 공통 회생–마찰 Blending, 노면 마찰계수 0.9 및 0.2 조건을 사용한다. A-09/B-09와 A-02/B-02를 각각 같은 노면 내에서 비교한다.
