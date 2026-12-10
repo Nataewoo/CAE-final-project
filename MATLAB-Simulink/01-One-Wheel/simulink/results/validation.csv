@@ -1,0 +1,6 @@
+Check,Value,Unit,Pass
+HalfStepDistance,5.18393720140421e-11,percent,1
+HalfStepNetEnergy,1.10287445895668e-09,percent,1
+HalfStepPeakJerk,1.11042425659944e-08,percent,1
+NoABSLockObserved,3.15,second,1
+RoadTransitionLock,0,second,1

@@ -1,0 +1,4 @@
+run_speed_kmh 60
+road_mu 0.9
+t_end_A 6.672[s]
+t_end_B 6.694[s]

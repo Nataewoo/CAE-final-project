@@ -1,0 +1,8 @@
+# Simulink, Python, and local analysis outputs
+slprj/
+*.slxc
+*.slx.autosave
+*.asv
+__pycache__/
+*.mph.lock
+COMSOL/generated-inputs/
