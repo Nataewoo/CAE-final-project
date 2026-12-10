@@ -1,3 +1,2 @@
 COMSOL/mu_*/*.mph filter=lfs diff=lfs merge=lfs -text
-MATLAB-Simulink/04-Study-60kmh/results/**/raw/*_raw_history.csv filter=lfs diff=lfs merge=lfs -text
 COMSOL/mu_*/*_FL_import.csv -text

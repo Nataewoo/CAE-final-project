@@ -5,4 +5,3 @@ slprj/
 *.asv
 __pycache__/
 *.mph.lock
-COMSOL/generated-inputs/
