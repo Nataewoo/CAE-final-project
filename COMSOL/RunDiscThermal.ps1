@@ -30,10 +30,9 @@ if ($singleRoad) {
 function Invoke-ComsolProcess {
     param([string]$Work, [string]$Program, [string[]]$Arguments, [string]$Log)
     $process = Start-Process -FilePath (Join-Path $comsolBin $Program) -ArgumentList $Arguments `
-        -WorkingDirectory $Work -PassThru -WindowStyle Hidden `
+        -WorkingDirectory $Work -PassThru -Wait -WindowStyle Hidden `
         -RedirectStandardOutput (Join-Path $Work "$Log.out") `
         -RedirectStandardError (Join-Path $Work "$Log.err")
-    $process.WaitForExit()
     if ($process.ExitCode -ne 0) { throw "$Program failed. See the $Log logs in $Work" }
 }
 

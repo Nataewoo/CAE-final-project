@@ -20,7 +20,7 @@ py prepare_inputs.py '../MATLAB-Simulink/04-Study-60kmh/results/strong_brake_202
 Windows의 COMSOL 6.4(Heat Transfer Module, Application Libraries의 `brake_disc.mph`)와 Python의 NumPy·SciPy·Matplotlib가 필요하다. 설치 디렉터리가 기본 경로(`C:\Program Files\COMSOL\COMSOL64\Multiphysics`)와 다르면 `RunDiscThermal.ps1`의 실행 파일 경로와 `BuildDiscThermal.java`의 예제 모델 경로를 맞춘다.
 
 ```powershell
-.\RunDiscThermal.ps1 -RunFolder '../MATLAB-Simulink/04-Study-60kmh/results/strong_brake_20261128_152000'
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\RunDiscThermal.ps1 -RunFolder '../MATLAB-Simulink/04-Study-60kmh/results/strong_brake_20261128_152000'
 ```
 
 입력 CSV를 가공하고, `BuildDiscThermal.java`로 계산한 뒤 `plot_thermal.py`와 `ExportDiscPlots.java`로 결과를 출력한다. 생성한 MPH와 CSV는 입력 실행 폴더와 같은 위치의 `COMSOL_strong_brake_20261128_152000` 아래에 저장된다. 노면 파일명은 각각 `Test2_FL_A_Thermal.mph`와 `Test2_FL_B_Thermal.mph`다.
